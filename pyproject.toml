@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "morse-nvfp4"
+version = "0.1.0"
+description = "Morse: Full NVFP4 Pretraining with Near-Optimal Unbiased Gradients"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.11"
+authors = [
+  {name = "Vincent Counathe"},
+  {name = "David Hartmann"},
+  {name = "Chuan Li"},
+  {name = "Christopher De Sa"},
+]
+dependencies = [
+  "numpy>=1.26",
+  "torch>=2.8",
+]
+
+[project.optional-dependencies]
+data = [
+  "huggingface-hub>=0.26",
+  "pyarrow>=17",
+  "transformers>=5.12",
+]
+eval = [
+  "lm-eval>=0.4.13",
+  "safetensors>=0.4",
+  "transformers>=5.12",
+]
+plot = [
+  "matplotlib>=3.8",
+]
+dev = [
+  "pytest>=7.4",
+]
+
+[project.scripts]
+morse-bench = "morse_nvfp4.bench:main"
+morse-b200-quickstart = "morse_nvfp4.bench_b200:main"
+
+[project.urls]
+Homepage = "https://morse-nvfp4-pretraining.github.io/"
+Repository = "https://github.com/morse-nvfp4-pretraining/morse"
+
+[tool.setuptools.packages.find]
+include = ["morse_nvfp4*"]
+
+[tool.setuptools.package-data]
+morse_nvfp4 = [
+  "csrc/**/*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

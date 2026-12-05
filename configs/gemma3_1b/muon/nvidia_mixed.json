@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "sequence_length": 8192,
+  "micro_batch_size": 4,
+  "global_batch_size": 256,
+  "data_parallel_size": 4,
+  "tokens_per_parameter": 20,
+  "lr_warmup_updates": 100,
+  "checkpoint_interval": 100,
+  "validation_interval": 100,
+  "validation_sequences": 32,
+  "warmup_updates": 20,
+  "measured_updates": 50,
+  "seed": 2027,
+  "mtp_layers": 0,
+  "model": "gemma3-1b",
+  "optimizer": "muon",
+  "throughput_loss": "ce_overwrite",
+  "normalization_kernels": "cudnn",
+  "precision": "nvfp4",
+  "nvfp4_bf16_last_layers": 4
+}

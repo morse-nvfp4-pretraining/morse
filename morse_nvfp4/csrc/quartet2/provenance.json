@@ -1,0 +1,21 @@
+{
+  "commit": "5f2a47e8f464b17ef4b1cac78db8d14edd1f3f7d",
+  "license": "Apache-2.0",
+  "modifications": [
+    "current CUDA stream passed to host launchers and cudaMemsetAsync",
+    "only scale-conversion portion extracted from group_transform_and_eden.cu",
+    "local pointer-only pybind11 binding; no numerical device code changes",
+    "undefine PyTorch-injected __CUDA_NO_BFLOAT16_CONVERSIONS__ for upstream BF16 conversions"
+  ],
+  "repository": "https://github.com/IST-DASLab/Quartet-II",
+  "upstream_sha256": {
+    "kernels/csrc/group_transform_and_eden.cu": "b983df4f9868e6593e94956d743041402af042eaa8ccad515f2d7185e11f7ede",
+    "kernels/csrc/had128_utils.cuh": "c623ab349f666eea8dffc0676bbf99c6c6542da610ad552593c4554bde6c110b",
+    "kernels/csrc/rht128_eden.cu": "04bdf547607d984a2c24ca8fe86761cafc95fd9f274b2af299576d2c29e5823d",
+    "kernels/csrc/rht128_requant.cu": "a4a5021b975a285ac92fdda0d2a91585e0f0d8e3c779abc3dcae5a4d715225f3",
+    "kernels/csrc/round_four_six.cu": "1beec83c11ba6e6a603ef8a4abffd4e87a4a8fe4f0fc47748530725432402bb7",
+    "kernels/csrc/strided_iter.cuh": "9ceb29e02dec0d0932ef1cac0fd5d168cc2143d4901bfd5592a3084875f5e3fa",
+    "kernels/csrc/utils.cuh": "68cf9dbbd18d9b000ed543a49b8e5bb74a4d8fec6ae79909152cf17d7561c039",
+    "kernels/csrc/vec.cuh": "421d968098b75305c1f6be8e5da70a841fd6499abf5a2f23e1a1c0ddf290177c"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "upstream_repository": "https://github.com/IST-DASLab/Quartet-II",
+  "upstream_commit": "5f2a47e8f464b17ef4b1cac78db8d14edd1f3f7d",
+  "license": "Apache-2.0",
+  "source_file": "morse_nvfp4/csrc/quartet2/rht128_requant.cu",
+  "source_sha256": "a5623fae27020e8a5a68af5a092c879be08d08970162c62d9ce355c684b8993f",
+  "changes": [
+    "Retain packed transpose/decode/BF16 H128 MMA pipeline via unchanged author helper headers",
+    "First packed-H128 pass reduces actual FP32 amax",
+    "Second identical pass directly encodes FP32 H128 output with E4M3 RNE scales and E2M1 RTN search over 6 then 4",
+    "No EDEN correction, temporary BF16 scales, or stochastic scale conversion",
+    "Separate extension exports requantize only; CUDA stream and output swizzle preserved"
+  ]
+}
